@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <button onclick="toggleDarkMode()" class="dark-mode-toggle">🌓</button>
+
+  <div class="container">
+    <h1>Weather App</h1>
+
+    <div class="input-group">
+      <input type="text" id="cityInput" placeholder="Enter city name" />
+      <span class="material-icons dropdown-icon" onclick="toggleSuggestions()">arrow_drop_down</span>
+      <ul id="suggestions"></ul>
+    </div>
+
+    <button onclick="getWeather()">Get Weather</button>
+    
+    <div class="divider">
+      <span>OR</span>
+    </div>
+    
+    <button onclick="getWeatherByGPS()">📍 Use My Location</button>
+
+    <div id="weatherResult">
+      <p id="loadingText" style="display: none;">⏳ Fetching weather…</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
